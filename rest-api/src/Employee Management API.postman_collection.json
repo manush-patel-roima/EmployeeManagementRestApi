@@ -1,0 +1,2424 @@
+{
+  "info": {
+    "_postman_id": "950f12ec-6665-46ba-9d87-39afa7e7f005",
+    "name": "Employee Management API",
+    "description": "API documentation for the Employee Management REST API built with Spring Boot 4",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52039189",
+    "_collection_link": "https://go.postman.co/collection/52039189-950f12ec-6665-46ba-9d87-39afa7e7f005?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "v1",
+          "item": [
+            {
+              "name": "employees",
+              "item": [
+                {
+                  "name": "{id}",
+                  "item": [
+                    {
+                      "name": "picture",
+                      "item": [
+                        {
+                          "name": "Fetch employee profile picture (uses caching)",
+                          "request": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id",
+                                "picture"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1"
+                                }
+                              ]
+                            }
+                          },
+                          "response": [
+                            {
+                              "name": "OK",
+                              "originalRequest": {
+                                "method": "GET",
+                                "header": [
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  }
+                                ],
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "picture"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "6224"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "OK",
+                              "code": 200,
+                              "_postman_previewlanguage": "text",
+                              "header": [
+                                {
+                                  "key": "Content-Type",
+                                  "value": "*/*"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "string"
+                            },
+                            {
+                              "name": "Fetch employee profile picture (uses caching)",
+                              "originalRequest": {
+                                "method": "GET",
+                                "header": [
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  },
+                                  {
+                                    "key": "Authorization",
+                                    "value": "Bearer {{token}}}",
+                                    "type": "text"
+                                  }
+                                ],
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "picture"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "1"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "Internal Server Error",
+                              "code": 500,
+                              "_postman_previewlanguage": null,
+                              "header": [
+                                {
+                                  "key": "X-Content-Type-Options",
+                                  "value": "nosniff"
+                                },
+                                {
+                                  "key": "X-XSS-Protection",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "Cache-Control",
+                                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                                },
+                                {
+                                  "key": "Pragma",
+                                  "value": "no-cache"
+                                },
+                                {
+                                  "key": "Expires",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "X-Frame-Options",
+                                  "value": "DENY"
+                                },
+                                {
+                                  "key": "Content-Type",
+                                  "value": "application/json"
+                                },
+                                {
+                                  "key": "Transfer-Encoding",
+                                  "value": "chunked"
+                                },
+                                {
+                                  "key": "Date",
+                                  "value": "Mon, 02 Feb 2026 20:55:24 GMT"
+                                },
+                                {
+                                  "key": "Connection",
+                                  "value": "close"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "{\n    \"timestamp\": \"2026-02-02T20:55:24.392Z\",\n    \"message\": \"class com.em.rest_api.entity.Employee cannot be cast to class [B (com.em.rest_api.entity.Employee is in unnamed module of loader 'app'; [B is in module java.base of loader 'bootstrap')\",\n    \"details\": \"uri=/api/v1/employees/1/picture\",\n    \"status\": 500\n}"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Upload employee profile picture",
+                          "request": {
+                            "method": "POST",
+                            "header": [
+                              {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                              },
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "body": {
+                              "mode": "formdata",
+                              "formdata": [
+                                {
+                                  "key": "file",
+                                  "type": "file",
+                                  "uuid": "5eabef7e-f4a9-4afc-ae01-b2232f460cd3",
+                                  "src": "/C:/Users/patelman/Pictures/Screenshots/Screenshot (47).png"
+                                }
+                              ]
+                            },
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id",
+                                "picture"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1"
+                                }
+                              ]
+                            }
+                          },
+                          "response": [
+                            {
+                              "name": "OK",
+                              "originalRequest": {
+                                "method": "POST",
+                                "header": [
+                                  {
+                                    "key": "Content-Type",
+                                    "value": "application/json"
+                                  },
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  }
+                                ],
+                                "body": {
+                                  "mode": "raw",
+                                  "raw": "{\n  \"file\": \"string\"\n}",
+                                  "options": {
+                                    "raw": {
+                                      "headerFamily": "json",
+                                      "language": "json"
+                                    }
+                                  }
+                                },
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "picture"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "6224"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "OK",
+                              "code": 200,
+                              "_postman_previewlanguage": "text",
+                              "header": [
+                                {
+                                  "key": "Content-Type",
+                                  "value": "*/*"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "string"
+                            },
+                            {
+                              "name": "Upload employee profile picture",
+                              "originalRequest": {
+                                "method": "POST",
+                                "header": [
+                                  {
+                                    "key": "Content-Type",
+                                    "value": "application/json"
+                                  },
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  },
+                                  {
+                                    "key": "Authorization",
+                                    "value": "Bearer {{token}}}",
+                                    "type": "text"
+                                  }
+                                ],
+                                "body": {
+                                  "mode": "formdata",
+                                  "formdata": [
+                                    {
+                                      "key": "file",
+                                      "type": "file",
+                                      "uuid": "5eabef7e-f4a9-4afc-ae01-b2232f460cd3",
+                                      "src": "/C:/Users/patelman/Pictures/Screenshots/Screenshot (47).png"
+                                    }
+                                  ],
+                                  "options": {
+                                    "raw": {
+                                      "headerFamily": "json",
+                                      "language": "json"
+                                    }
+                                  }
+                                },
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/picture",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "picture"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "1"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "OK",
+                              "code": 200,
+                              "_postman_previewlanguage": null,
+                              "header": [
+                                {
+                                  "key": "X-Content-Type-Options",
+                                  "value": "nosniff"
+                                },
+                                {
+                                  "key": "X-XSS-Protection",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "Cache-Control",
+                                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                                },
+                                {
+                                  "key": "Pragma",
+                                  "value": "no-cache"
+                                },
+                                {
+                                  "key": "Expires",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "X-Frame-Options",
+                                  "value": "DENY"
+                                },
+                                {
+                                  "key": "Content-Type",
+                                  "value": "text/plain;charset=UTF-8"
+                                },
+                                {
+                                  "key": "Content-Length",
+                                  "value": "37"
+                                },
+                                {
+                                  "key": "Date",
+                                  "value": "Mon, 02 Feb 2026 20:54:34 GMT"
+                                },
+                                {
+                                  "key": "Keep-Alive",
+                                  "value": "timeout=60"
+                                },
+                                {
+                                  "key": "Connection",
+                                  "value": "keep-alive"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "Profile picture uploaded successfully"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "department",
+                      "item": [
+                        {
+                          "name": "Update employee department (PATCH)",
+                          "request": {
+                            "method": "PATCH",
+                            "header": [
+                              {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                              },
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "body": {
+                              "mode": "raw",
+                              "raw": "{\n  \"department\": \"HR\"\n}",
+                              "options": {
+                                "raw": {
+                                  "headerFamily": "json",
+                                  "language": "json"
+                                }
+                              }
+                            },
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id/department",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id",
+                                "department"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1",
+                                  "type": "string"
+                                }
+                              ]
+                            }
+                          },
+                          "response": [
+                            {
+                              "name": "OK",
+                              "originalRequest": {
+                                "method": "PATCH",
+                                "header": [
+                                  {
+                                    "key": "Content-Type",
+                                    "value": "application/json"
+                                  },
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  }
+                                ],
+                                "body": {
+                                  "mode": "raw",
+                                  "raw": "{\n  \"department\": \"string\"\n}",
+                                  "options": {
+                                    "raw": {
+                                      "headerFamily": "json",
+                                      "language": "json"
+                                    }
+                                  }
+                                },
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/department",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "department"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "6224"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "OK",
+                              "code": 200,
+                              "_postman_previewlanguage": "text",
+                              "header": [
+                                {
+                                  "key": "Content-Type",
+                                  "value": "*/*"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "{\n  \"department\": \"string\",\n  \"email\": \"rxN9p09pOhGkCLy@TcXUMQVdfxkIEYxbz.vz\",\n  \"name\": \"string\",\n  \"id\": 4623,\n  \"profilePicture\": \"string\"\n}"
+                            },
+                            {
+                              "name": "Update employee department (PATCH)",
+                              "originalRequest": {
+                                "method": "PATCH",
+                                "header": [
+                                  {
+                                    "key": "Content-Type",
+                                    "value": "application/json"
+                                  },
+                                  {
+                                    "key": "Accept",
+                                    "value": "*/*"
+                                  },
+                                  {
+                                    "key": "Authorization",
+                                    "value": "Bearer {{token}}}",
+                                    "type": "text"
+                                  }
+                                ],
+                                "body": {
+                                  "mode": "raw",
+                                  "raw": "{\n  \"department\": \"HR\"\n}",
+                                  "options": {
+                                    "raw": {
+                                      "headerFamily": "json",
+                                      "language": "json"
+                                    }
+                                  }
+                                },
+                                "url": {
+                                  "raw": "{{baseUrl}}/api/v1/employees/:id/department",
+                                  "host": [
+                                    "{{baseUrl}}"
+                                  ],
+                                  "path": [
+                                    "api",
+                                    "v1",
+                                    "employees",
+                                    ":id",
+                                    "department"
+                                  ],
+                                  "variable": [
+                                    {
+                                      "key": "id",
+                                      "value": "1",
+                                      "enabled": true,
+                                      "type": "text"
+                                    }
+                                  ]
+                                }
+                              },
+                              "status": "OK",
+                              "code": 200,
+                              "_postman_previewlanguage": null,
+                              "header": [
+                                {
+                                  "key": "X-Content-Type-Options",
+                                  "value": "nosniff"
+                                },
+                                {
+                                  "key": "X-XSS-Protection",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "Cache-Control",
+                                  "value": "no-cache, no-store, max-age=0, must-revalidate"
+                                },
+                                {
+                                  "key": "Pragma",
+                                  "value": "no-cache"
+                                },
+                                {
+                                  "key": "Expires",
+                                  "value": "0"
+                                },
+                                {
+                                  "key": "X-Frame-Options",
+                                  "value": "DENY"
+                                },
+                                {
+                                  "key": "Content-Type",
+                                  "value": "application/json"
+                                },
+                                {
+                                  "key": "Transfer-Encoding",
+                                  "value": "chunked"
+                                },
+                                {
+                                  "key": "Date",
+                                  "value": "Mon, 02 Feb 2026 20:51:54 GMT"
+                                },
+                                {
+                                  "key": "Keep-Alive",
+                                  "value": "timeout=60"
+                                },
+                                {
+                                  "key": "Connection",
+                                  "value": "keep-alive"
+                                }
+                              ],
+                              "cookie": [],
+                              "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@company.com\",\n    \"department\": \"HR\",\n    \"profilePicture\": null\n}"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Retrieve employee by ID",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "6224"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n  \"department\": \"string\",\n  \"email\": \"rxN9p09pOhGkCLy@TcXUMQVdfxkIEYxbz.vz\",\n  \"name\": \"string\",\n  \"id\": 4623,\n  \"profilePicture\": \"string\"\n}"
+                        },
+                        {
+                          "name": "Retrieve employee by ID",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1",
+                                  "enabled": true,
+                                  "type": "text"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "DENY"
+                            },
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            },
+                            {
+                              "key": "Transfer-Encoding",
+                              "value": "chunked"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Mon, 02 Feb 2026 20:35:14 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@example.com\",\n    \"department\": \"IT\",\n    \"profilePicture\": null\n}"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Update a complete employee record",
+                      "request": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"department\": \"Engineering\",\n  \"name\": \"Ravi Patel\",\n  \"email\": \"ravi.patel@company.com\"\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "PUT",
+                            "header": [
+                              {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                              },
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "body": {
+                              "mode": "raw",
+                              "raw": "{\n  \"department\": \"string\",\n  \"name\": \"string\",\n  \"email\": \"UkzanM08A@gc.cjk\"\n}",
+                              "options": {
+                                "raw": {
+                                  "headerFamily": "json",
+                                  "language": "json"
+                                }
+                              }
+                            },
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "6224"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n  \"department\": \"string\",\n  \"email\": \"rxN9p09pOhGkCLy@TcXUMQVdfxkIEYxbz.vz\",\n  \"name\": \"string\",\n  \"id\": 4623,\n  \"profilePicture\": \"string\"\n}"
+                        },
+                        {
+                          "name": "Update a complete employee record",
+                          "originalRequest": {
+                            "method": "PUT",
+                            "header": [
+                              {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                              },
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "body": {
+                              "mode": "raw",
+                              "raw": "{\n  \"department\": \"Engineering\",\n  \"name\": \"Ravi Patel\",\n  \"email\": \"ravi.patel@company.com\"\n}",
+                              "options": {
+                                "raw": {
+                                  "headerFamily": "json",
+                                  "language": "json"
+                                }
+                              }
+                            },
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1",
+                                  "enabled": true,
+                                  "type": "text"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "DENY"
+                            },
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            },
+                            {
+                              "key": "Transfer-Encoding",
+                              "value": "chunked"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Mon, 02 Feb 2026 20:50:21 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@company.com\",\n    \"department\": \"Engineering\",\n    \"profilePicture\": null\n}"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Delete an employee",
+                      "request": {
+                        "method": "DELETE",
+                        "header": [
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "DELETE",
+                            "header": [],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "6224"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [],
+                          "cookie": [],
+                          "body": ""
+                        },
+                        {
+                          "name": "Delete an employee",
+                          "originalRequest": {
+                            "method": "DELETE",
+                            "header": [
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/:id",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                ":id"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "id",
+                                  "value": "1"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "No Content",
+                          "code": 204,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "DENY"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Mon, 02 Feb 2026 21:00:37 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": null
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "cookie",
+                  "item": [
+                    {
+                      "name": "Endpoint that returns a cookie",
+                      "request": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Cookie",
+                            "value": "api_session_id=sample-cookie-value-12345",
+                            "type": "text"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees/cookie",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees",
+                            "cookie"
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/cookie",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                "cookie"
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "string"
+                        },
+                        {
+                          "name": "Endpoint that returns a cookie",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "key": "Cookie",
+                                "value": "api_session_id=sample-cookie-value-12345",
+                                "type": "text"
+                              },
+                              {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}}",
+                                "type": "text"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/v1/employees/cookie",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "v1",
+                                "employees",
+                                "cookie"
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "Set-Cookie",
+                              "value": "api_session_id=sample-cookie-value-12345; Expires=Mon, 02 Feb 2026 21:59:25 GMT; Max-Age=3600; Path=/; HttpOnly"
+                            },
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "DENY"
+                            },
+                            {
+                              "key": "Content-Type",
+                              "value": "text/plain;charset=UTF-8"
+                            },
+                            {
+                              "key": "Content-Length",
+                              "value": "43"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Mon, 02 Feb 2026 20:59:25 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "Cookie has been set in the response header."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Retrieve all employees",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}}",
+                        "type": "text"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/v1/employees?version=1",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "v1",
+                        "employees"
+                      ],
+                      "query": [
+                        {
+                          "key": "version",
+                          "value": "1",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "[\n  {\n    \"department\": \"string\",\n    \"email\": \"jHwrrTi-sKC@GzhXkopefC.dy\",\n    \"name\": \"string\",\n    \"id\": 8844,\n    \"profilePicture\": \"string\"\n  },\n  {\n    \"department\": \"string\",\n    \"email\": \"RyjyWKa@PvbgPIwSQkApqcxkrRtbrCcTYjF.hh\",\n    \"name\": \"string\",\n    \"id\": 724,\n    \"profilePicture\": \"string\"\n  }\n]"
+                    },
+                    {
+                      "name": "Retrieve all employees",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees"
+                          ],
+                          "query": [
+                            {
+                              "key": "",
+                              "value": "",
+                              "type": "text",
+                              "disabled": true
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "",
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "DENY"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Mon, 02 Feb 2026 20:28:29 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [
+                        {
+                          "expires": "Invalid Date",
+                          "domain": "",
+                          "path": ""
+                        }
+                      ],
+                      "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Ravi Patel\",\n        \"email\": \"ravi.patel@example.com\",\n        \"department\": \"IT\",\n        \"profilePicture\": null\n    }\n]"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create a new employee",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"department\": \"IT\",\n  \"name\": \"Ravi Patel\",\n  \"email\": \"ravi.patel@example.com\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/v1/employees",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "v1",
+                        "employees"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"department\": \"string\",\n  \"name\": \"string\",\n  \"email\": \"UkzanM08A@gc.cjk\"\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"department\": \"string\",\n  \"email\": \"rxN9p09pOhGkCLy@TcXUMQVdfxkIEYxbz.vz\",\n  \"name\": \"string\",\n  \"id\": 4623,\n  \"profilePicture\": \"string\"\n}"
+                    },
+                    {
+                      "name": "Create a new employee",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}",
+                            "type": "text"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"department\": \"IT\",\n  \"name\": \"Ravi Patel\",\n  \"email\": \"ravi.patel@example.com\"\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/v1/employees",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "v1",
+                            "employees"
+                          ]
+                        }
+                      },
+                      "status": "Created",
+                      "code": 201,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "DENY"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Mon, 02 Feb 2026 20:16:56 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@example.com\",\n    \"department\": \"IT\",\n    \"profilePicture\": null\n}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "employees",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "get Employee By Id V1",
+                  "request": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "X-API-VERSION",
+                        "value": "1",
+                        "disabled": true
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}}",
+                        "type": "text"
+                      },
+                      {
+                        "key": "",
+                        "value": "",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/employees/:id?version=1",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "employees",
+                        ":id"
+                      ],
+                      "query": [
+                        {
+                          "key": "version",
+                          "value": "1",
+                          "type": "text"
+                        }
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1",
+                          "type": "string"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "X-API-VERSION",
+                            "value": "1"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/employees/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "employees",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "6224"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"department\": \"string\",\n  \"email\": \"rxN9p09pOhGkCLy@TcXUMQVdfxkIEYxbz.vz\",\n  \"name\": \"string\",\n  \"id\": 4623,\n  \"profilePicture\": \"string\"\n}"
+                    },
+                    {
+                      "name": "get Employee By Id V1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "X-API-VERSION",
+                            "value": "1"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/employees/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "employees",
+                            ":id"
+                          ],
+                          "query": [
+                            {
+                              "key": "",
+                              "value": "",
+                              "type": "text",
+                              "disabled": true
+                            }
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1",
+                              "enabled": true,
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "",
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "DENY"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Mon, 02 Feb 2026 20:38:00 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [
+                        {
+                          "expires": "Invalid Date",
+                          "domain": "",
+                          "path": ""
+                        }
+                      ],
+                      "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@example.com\",\n    \"department\": \"IT\",\n    \"profilePicture\": null\n}"
+                    },
+                    {
+                      "name": "get Employee By Id V1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "X-API-VERSION",
+                            "value": "1",
+                            "disabled": true
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "key": "Authorization",
+                            "value": "Bearer {{token}}}",
+                            "type": "text"
+                          },
+                          {
+                            "key": "",
+                            "value": "",
+                            "type": "text",
+                            "disabled": true
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/employees/:id?version=1",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "employees",
+                            ":id"
+                          ],
+                          "query": [
+                            {
+                              "key": "version",
+                              "value": "1",
+                              "type": "text"
+                            }
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1",
+                              "enabled": true,
+                              "type": "text"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "DENY"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Mon, 02 Feb 2026 20:40:16 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 1,\n    \"name\": \"Ravi Patel\",\n    \"email\": \"ravi.patel@example.com\",\n    \"department\": \"IT\",\n    \"profilePicture\": null\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "get All Employees V1",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "X-API-VERSION",
+                    "value": "1",
+                    "disabled": true
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{token}}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/employees?version=1",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "employees"
+                  ],
+                  "query": [
+                    {
+                      "key": "version",
+                      "value": "1",
+                      "type": "text"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "X-API-VERSION",
+                        "value": "1"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/employees",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "employees"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"department\": \"string\",\n    \"email\": \"jHwrrTi-sKC@GzhXkopefC.dy\",\n    \"name\": \"string\",\n    \"id\": 8844,\n    \"profilePicture\": \"string\"\n  },\n  {\n    \"department\": \"string\",\n    \"email\": \"RyjyWKa@PvbgPIwSQkApqcxkrRtbrCcTYjF.hh\",\n    \"name\": \"string\",\n    \"id\": 724,\n    \"profilePicture\": \"string\"\n  }\n]"
+                },
+                {
+                  "name": "get All Employees V1",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "X-API-VERSION",
+                        "value": "1"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}}",
+                        "type": "text"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/employees",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "employees"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "DENY"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 02 Feb 2026 20:23:36 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Ravi Patel\",\n        \"email\": \"ravi.patel@example.com\",\n        \"department\": \"IT\",\n        \"profilePicture\": null\n    }\n]"
+                },
+                {
+                  "name": "get All Employees V1",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "X-API-VERSION",
+                        "value": "1",
+                        "disabled": true
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}}",
+                        "type": "text"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/employees?version=1",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "employees"
+                      ],
+                      "query": [
+                        {
+                          "key": "version",
+                          "value": "1",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "DENY"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 02 Feb 2026 20:47:31 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Ravi Patel\",\n        \"email\": \"ravi.patel@example.com\",\n        \"department\": \"IT\",\n        \"profilePicture\": null\n    }\n]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "login",
+          "item": [
+            {
+              "name": "login",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"password\": \"admin123\",\n  \"username\": \"admin\"\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/auth/login",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"password\": \"string\",\n  \"username\": \"strin\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/auth/login",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{}"
+                },
+                {
+                  "name": "login",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"password\": \"admin123\",\n  \"username\": \"admin\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/auth/login",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "DENY"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 02 Feb 2026 20:06:44 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3MDA2MjgwNCwiZXhwIjoxNzcwMDY2NDA0fQ.eOaHWqSxvSZU4y4OMJuLtb8elUXo1VjjvaT7YQGYSyA\"\n}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
